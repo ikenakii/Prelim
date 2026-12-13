@@ -35,7 +35,7 @@ def insert(root, value):
 
 def build_bst(values):
     root = None
-    # iniikot ang bawat value sa listahan upang ipasok sa bst at awtomatikong hindi isama ang nauulit
+  
     for v in values:
         root = insert(root, v)
     return root
@@ -101,7 +101,7 @@ def read_values():
             continue
         valid = True
         nums = []
-        # sinusuri ang bawat token kung buong numero upang matiyak na walang invalid input
+     
         for p in parts:
             try:
                 nums.append(int(p))
@@ -195,7 +195,7 @@ def run_program_5():
 
 
 def main():
-    # pinapanatiling bukas ang menu hanggang piliin ng user ang 0 para lumabas
+    
     while True:
         print("\n1 Traverse Given Binary Tree")
         print("2 Build and Traverse BST")
