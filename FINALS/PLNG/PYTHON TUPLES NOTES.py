@@ -53,7 +53,7 @@ def demo_6_one_item_and_empty():
 
 def demo_7_looping():
     subjects = ("Python", "Java", "Database")
-    # iniikot ng for loop ang bawat subject sa tuple at ipinapakita ito isa-isa
+
     for subject in subjects:
         print(subject)
 
@@ -106,7 +106,7 @@ def demo_13_return_multiple():
 
 
 def main():
-    # pinapanatiling tumatakbo ang menu hanggang pindutin ng user ang 0 para lumabas
+   
     while True:
         print("\n1 Accessing items by position")
         print("2 Understanding immutability")
